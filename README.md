@@ -15,7 +15,7 @@ I build tools for security operations and local AI. I earned my B.S. in Computer
 
 ## Open-source contributions
 
-- **Unsloth Studio:** [Added native Qwen4 reasoning controls and tool calling on MLX](https://github.com/unslothai/unsloth/pull/21480) (merged upstream), with regression tests for capability detection and tool-result replay.
+- **Unsloth Studio:** [Added native Qwen4 tool calling on MLX](https://github.com/unslothai/unsloth/pull/21480) (merged upstream), with regression tests for tool capability detection and reasoning replay during tool calls.
 - **MemPalace:** Added [opt-in EmbeddingGemma 2 support and local media retrieval](https://github.com/MemPalace/mempalace/pull/2694) and contributed the [`mempalace mcp` command with setup guidance](https://github.com/MemPalace/mempalace/pull/315).
 
 ## Other projects
